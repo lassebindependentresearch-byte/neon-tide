@@ -1,0 +1,23 @@
+# Godot 4+ specific ignores
+.godot/
+
+# Godot-specific ignores
+*.translation
+
+# Imported textures and samples if regenerated locally
+.import/
+export.cfg
+export_credentials.cfg
+
+# Local test captures & scratch folders
+.shots/
+.vibe/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
